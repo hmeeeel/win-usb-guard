@@ -1,0 +1,142 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Исходные файлы">
+      <UniqueIdentifier>{4FC737F1-C7A5-4376-A066-2A32D752A2FF}</UniqueIdentifier>
+      <Extensions>cpp;c;cc;cxx;c++;cppm;ixx;def;odl;idl;hpj;bat;asm;asmx</Extensions>
+    </Filter>
+    <Filter Include="Файлы заголовков">
+      <UniqueIdentifier>{93995380-89BD-4b04-88EB-625FBE52EBFB}</UniqueIdentifier>
+      <Extensions>h;hh;hpp;hxx;h++;hm;inl;inc;ipp;xsd</Extensions>
+    </Filter>
+    <Filter Include="Файлы ресурсов">
+      <UniqueIdentifier>{67DA6AB6-F800-4c08-8B7A-83BB121AAD01}</UniqueIdentifier>
+      <Extensions>rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe;resx;tiff;tif;png;wav;mfcribbon-ms</Extensions>
+    </Filter>
+    <Filter Include="Исходные файлы\Models">
+      <UniqueIdentifier>{a8078a76-002f-48ba-b701-fcaba197eeb0}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Исходные файлы\Views">
+      <UniqueIdentifier>{a2574eb0-1402-449a-b725-f943978bc134}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Исходные файлы\Controllers">
+      <UniqueIdentifier>{847658a9-de89-477f-861b-d65e8bc293e5}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Исходные файлы\Services">
+      <UniqueIdentifier>{74d19dfc-c177-4969-8255-9667e618b83d}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Исходные файлы\Logger">
+      <UniqueIdentifier>{f79fa273-ff10-4f76-8b1b-2a6c9608d791}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Исходные файлы\ArduinoAuthService">
+      <UniqueIdentifier>{3d70aaff-5aec-4828-9a8f-67e16ff5223d}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Исходные файлы\Statistics">
+      <UniqueIdentifier>{9e9e0275-8fe2-420c-ae09-70fc161f2cf9}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="Resource.h">
+      <Filter>Файлы заголовков</Filter>
+    </ClInclude>
+    <ClInclude Include="USBDeviceInfo.h">
+      <Filter>Исходные файлы\Models</Filter>
+    </ClInclude>
+    <ClInclude Include="IDeviceModelObserver.h">
+      <Filter>Исходные файлы\Models</Filter>
+    </ClInclude>
+    <ClInclude Include="IMainView.h">
+      <Filter>Исходные файлы\Views</Filter>
+    </ClInclude>
+    <ClInclude Include="ITrayView.h">
+      <Filter>Исходные файлы\Views</Filter>
+    </ClInclude>
+    <ClInclude Include="USBDeviceModel.h">
+      <Filter>Исходные файлы\Models</Filter>
+    </ClInclude>
+    <ClInclude Include="IUSBDeviceService.h">
+      <Filter>Исходные файлы\Services</Filter>
+    </ClInclude>
+    <ClInclude Include="WindowsUSBService.h">
+      <Filter>Исходные файлы\Services</Filter>
+    </ClInclude>
+    <ClInclude Include="ApplicationController.h">
+      <Filter>Исходные файлы\Controllers</Filter>
+    </ClInclude>
+    <ClInclude Include="TrayIconView.h">
+      <Filter>Исходные файлы\Views</Filter>
+    </ClInclude>
+    <ClInclude Include="MainDialogView.h">
+      <Filter>Исходные файлы\Views</Filter>
+    </ClInclude>
+    <ClInclude Include="ILogger.h">
+      <Filter>Исходные файлы\Logger</Filter>
+    </ClInclude>
+    <ClInclude Include="FileLogger.h">
+      <Filter>Исходные файлы\Logger</Filter>
+    </ClInclude>
+    <ClInclude Include="IArduinoAuthService.h">
+      <Filter>Исходные файлы\ArduinoAuthService</Filter>
+    </ClInclude>
+    <ClInclude Include="ArduinoAuthService.h">
+      <Filter>Исходные файлы\ArduinoAuthService</Filter>
+    </ClInclude>
+    <ClInclude Include="IDeviceBlocker.h">
+      <Filter>Исходные файлы\ArduinoAuthService</Filter>
+    </ClInclude>
+    <ClInclude Include="DeviceBlocker.h">
+      <Filter>Исходные файлы\ArduinoAuthService</Filter>
+    </ClInclude>
+    <ClInclude Include="DeviceStatistics.h">
+      <Filter>Исходные файлы\Statistics</Filter>
+    </ClInclude>
+    <ClInclude Include="StatisticsDialog.h">
+      <Filter>Исходные файлы\Statistics</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="WindowsProject4.cpp">
+      <Filter>Исходные файлы</Filter>
+    </ClCompile>
+    <ClCompile Include="USBDeviceModel.cpp">
+      <Filter>Исходные файлы\Models</Filter>
+    </ClCompile>
+    <ClCompile Include="MainDialogView.cpp">
+      <Filter>Исходные файлы\Views</Filter>
+    </ClCompile>
+    <ClCompile Include="TrayIconView.cpp">
+      <Filter>Исходные файлы\Views</Filter>
+    </ClCompile>
+    <ClCompile Include="ApplicationController.cpp">
+      <Filter>Исходные файлы\Controllers</Filter>
+    </ClCompile>
+    <ClCompile Include="WindowsUSBService.cpp">
+      <Filter>Исходные файлы\Services</Filter>
+    </ClCompile>
+    <ClCompile Include="FileLogger.cpp">
+      <Filter>Исходные файлы\Logger</Filter>
+    </ClCompile>
+    <ClCompile Include="ArduinoAuthService.cpp">
+      <Filter>Исходные файлы\ArduinoAuthService</Filter>
+    </ClCompile>
+    <ClCompile Include="DeviceBlocker.cpp">
+      <Filter>Исходные файлы\ArduinoAuthService</Filter>
+    </ClCompile>
+    <ClCompile Include="DeviceStatistics.cpp">
+      <Filter>Исходные файлы\Statistics</Filter>
+    </ClCompile>
+    <ClCompile Include="StatisticsDialog.cpp">
+      <Filter>Исходные файлы\Statistics</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ResourceCompile Include="WindowsProject4.rc">
+      <Filter>Файлы ресурсов</Filter>
+    </ResourceCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <Image Include="WindowsProject4.ico">
+      <Filter>Файлы ресурсов</Filter>
+    </Image>
+  </ItemGroup>
+</Project>

@@ -1,0 +1,23 @@
+# Автоматическая нормализация переводов строк
+* text=auto
+
+# Исходный код C/C++ и Arduino
+*.cpp text
+*.h text
+*.ino text eol=lf
+
+# Файлы проектов Visual Studio
+*.sln text eol=crlf
+*.vcxproj text eol=crlf
+*.vcxproj.filters text eol=crlf
+*.rc binary
+
+# Документация и конфигурация Git
+*.md text eol=lf
+.gitignore text eol=lf
+.gitattributes text eol=lf
+
+# Бинарные ресурсы
+*.ico binary
+*.png binary
+*.jpg binary
